@@ -1,0 +1,5 @@
+yfinance==0.2.48
+requests==2.32.3
+python-dotenv==1.0.1
+schedule==1.2.2
+
